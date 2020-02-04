@@ -33,7 +33,17 @@
 | updated_at  | datetime  | not null                       |
 
 ## **Anime**
-
+| Column Name | Data Type | Details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| title       | string    | not null                       |
+| description | text      |                                |
+| genre       | string    |                                |
+| release_yr  | integer   | not null                       |
+| price       | integer   | not null                       |
+| studio_id   | integer   | not null, indexed, foreign key |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
 
 ## **Trailers**
 
