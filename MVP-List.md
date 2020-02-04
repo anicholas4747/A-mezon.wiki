@@ -1,6 +1,6 @@
 # MVP List
 
-Aにmezon, an Amazon clone, is an online shopping website that allows users to browse, purchase, and review Japanese anime.
+Aにmezon, an Amazon clone, is an online marketplace that allows users to browse, purchase, and review Japanese anime.
 
 ## 1. **Hosting on Heroku (TBD)**
 
