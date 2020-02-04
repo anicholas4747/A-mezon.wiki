@@ -42,13 +42,25 @@
 | release_yr  | integer   | not null                       |
 | price       | integer   | not null                       |
 | studio_id   | integer   | not null, indexed, foreign key |
-| created_at  | datetime  | not null                       |
-| updated_at  | datetime  | not null                       |
 
 ## **Trailers**
-
+| Column Name | Data Type | Details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| video_url   | string    |                                |
+| anime_id    | integer   | not null, indexed, foreign key |
 
 ## **Pictures**
-
+| Column Name | Data Type | Details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| image_url   | string    |                                |
+| anime_id    | integer   | not null, indexed, foreign key |
 
 ## **Studios**
+| Column Name | Data Type | Details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| name        | string    | not null              |
+| description | text      |                       |
+| site_url    | string    |                       |
